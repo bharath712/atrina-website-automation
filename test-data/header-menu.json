@@ -1,0 +1,36 @@
+{
+    "menus": [
+        {
+            "label": "Home",
+            "url": "/"
+        },
+        {
+            "label": "About Us",
+            "url": "/about-us"
+        },
+        {
+            "label": "Business Solutions",
+            "url": "/business-solutions"
+        },
+        {
+            "label": "AI Solutions",
+            "url": "/ai-solutions"
+        },
+        {
+            "label": "Services",
+            "url": "/services"
+        },
+        {
+            "label": "Case Study",
+            "url": "/case-study"
+        },
+        {
+            "label": "Blog",
+            "url": "/blogs"
+        },
+        {
+            "label": "Contact Us",
+            "url": "/contact-use"
+        }
+    ]
+}
